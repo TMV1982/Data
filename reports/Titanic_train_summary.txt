@@ -1,0 +1,54 @@
+File: Titanic_train.csv
+Size: 61194 bytes
+Rows (excluding header): 891
+Columns: 12
+
+Column overview:
+- PassengerId: numeric | missing: 0 (0.00%) | non-missing: 891
+- Survived: numeric | missing: 0 (0.00%) | non-missing: 891
+- Pclass: numeric | missing: 0 (0.00%) | non-missing: 891
+- Name: categorical | missing: 0 (0.00%) | non-missing: 891
+- Sex: categorical | missing: 0 (0.00%) | non-missing: 891
+- Age: numeric | missing: 177 (19.87%) | non-missing: 714
+- SibSp: numeric | missing: 0 (0.00%) | non-missing: 891
+- Parch: numeric | missing: 0 (0.00%) | non-missing: 891
+- Ticket: categorical | missing: 0 (0.00%) | non-missing: 891
+- Fare: numeric | missing: 0 (0.00%) | non-missing: 891
+- Cabin: categorical | missing: 687 (77.10%) | non-missing: 204
+- Embarked: categorical | missing: 2 (0.22%) | non-missing: 889
+
+Numeric columns summary:
+- PassengerId: count=891 min=1 Q1=223.5 median=446 Q3=668.5 max=891 mean=446 std=257.4
+- Survived: count=891 min=0 Q1=0 median=0 Q3=1 max=1 mean=0.3838 std=0.4866
+- Pclass: count=891 min=1 Q1=2 median=3 Q3=3 max=3 mean=2.309 std=0.8361
+- Age: count=714 min=0.42 Q1=20.12 median=28 Q3=38 max=80 mean=29.7 std=14.53
+- SibSp: count=891 min=0 Q1=0 median=0 Q3=1 max=8 mean=0.523 std=1.103
+- Parch: count=891 min=0 Q1=0 median=0 Q3=0 max=6 mean=0.3816 std=0.8061
+- Fare: count=891 min=0 Q1=7.91 median=14.45 Q3=31 max=512.3 mean=32.2 std=49.69
+
+Categorical columns summary (top 10):
+- Name: unique=891 | top: Braund, Mr. Owen Harris(1), Cumings, Mrs. John Bradley (Florence Briggs Thayer)(1), Heikkinen, Miss. Laina(1), Futrelle, Mrs. Jacques Heath (Lily May Peel)(1), Allen, Mr. William Henry(1), Moran, Mr. James(1), McCarthy, Mr. Timothy J(1), Palsson, Master. Gosta Leonard(1), Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)(1), Nasser, Mrs. Nicholas (Adele Achem)(1)
+- Sex: unique=2 | top: male(577), female(314)
+- Ticket: unique=167 | top: CA. 2343(7), CA 2144(6), S.O.C. 14879(5), W./C. 6608(4), LINE(4), PC 17757(4), SC/Paris 2123(3), PC 17572(3), C.A. 34651(3), C.A. 31921(3)
+- Cabin: unique=147 | top: G6(4), C23 C25 C27(4), B96 B98(4), F33(3), E101(3), F2(3), D(3), C22 C26(3), C123(2), D33(2)
+- Embarked: unique=3 | top: S(644), C(168), Q(77)
+
+Top numeric correlations (absolute, up to 15):
+ 1. |r|=0.5495 between Pclass and Fare
+ 2. |r|=0.4148 between SibSp and Parch
+ 3. |r|=0.3692 between Pclass and Age
+ 4. |r|=0.3385 between Survived and Pclass
+ 5. |r|=0.3082 between Age and SibSp
+ 6. |r|=0.2573 between Survived and Fare
+ 7. |r|=0.2162 between Parch and Fare
+ 8. |r|=0.1891 between Age and Parch
+ 9. |r|=0.1597 between SibSp and Fare
+10. |r|=0.0961 between Age and Fare
+11. |r|=0.0831 between Pclass and SibSp
+12. |r|=0.0816 between Survived and Parch
+13. |r|=0.0772 between Survived and Age
+14. |r|=0.0575 between PassengerId and SibSp
+15. |r|=0.0368 between PassengerId and Age
+
+Target-like column 'Survived': 0=549, 1=342
+

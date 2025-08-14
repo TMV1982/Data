@@ -1,0 +1,50 @@
+File: Titanic_test.csv
+Size: 28629 bytes
+Rows (excluding header): 418
+Columns: 11
+
+Column overview:
+- PassengerId: numeric | missing: 0 (0.00%) | non-missing: 418
+- Pclass: numeric | missing: 0 (0.00%) | non-missing: 418
+- Name: categorical | missing: 0 (0.00%) | non-missing: 418
+- Sex: categorical | missing: 0 (0.00%) | non-missing: 418
+- Age: numeric | missing: 86 (20.57%) | non-missing: 332
+- SibSp: numeric | missing: 0 (0.00%) | non-missing: 418
+- Parch: numeric | missing: 0 (0.00%) | non-missing: 418
+- Ticket: categorical | missing: 0 (0.00%) | non-missing: 418
+- Fare: numeric | missing: 1 (0.24%) | non-missing: 417
+- Cabin: categorical | missing: 327 (78.23%) | non-missing: 91
+- Embarked: categorical | missing: 0 (0.00%) | non-missing: 418
+
+Numeric columns summary:
+- PassengerId: count=418 min=892 Q1=996.2 median=1100 Q3=1205 max=1309 mean=1100 std=120.8
+- Pclass: count=418 min=1 Q1=1 median=3 Q3=3 max=3 mean=2.266 std=0.8418
+- Age: count=332 min=0.17 Q1=21 median=27 Q3=39 max=76 mean=30.27 std=14.18
+- SibSp: count=418 min=0 Q1=0 median=0 Q3=1 max=8 mean=0.4474 std=0.8968
+- Parch: count=418 min=0 Q1=0 median=0 Q3=0 max=9 mean=0.3923 std=0.9814
+- Fare: count=417 min=0 Q1=7.896 median=14.45 Q3=31.5 max=512.3 mean=35.63 std=55.91
+
+Categorical columns summary (top 10):
+- Name: unique=418 | top: Kelly, Mr. James(1), Wilkes, Mrs. James (Ellen Needs)(1), Myles, Mr. Thomas Francis(1), Wirz, Mr. Albert(1), Hirvonen, Mrs. Alexander (Helga E Lindqvist)(1), Svensson, Mr. Johan Cervin(1), Connolly, Miss. Kate(1), Caldwell, Mr. Albert Francis(1), Abrahim, Mrs. Joseph (Sophie Halaut Easu)(1), Davies, Mr. John Samuel(1)
+- Sex: unique=2 | top: male(266), female(152)
+- Ticket: unique=98 | top: PC 17608(5), CA. 2343(4), C.A. 31029(3), PC 17483(3), SOTON/O.Q. 3101315(3), C.A. 2315(2), W./C. 6607(2), F.C.C. 13534(2), C 4001(2), CA 2144(2)
+- Cabin: unique=76 | top: B57 B59 B63 B66(3), B45(2), C78(2), C31(2), C23 C25 C27(2), C101(2), C55 C57(2), C116(2), C6(2), F4(2)
+- Embarked: unique=3 | top: S(270), C(102), Q(46)
+
+Top numeric correlations (absolute, up to 15):
+ 1. |r|=0.5771 between Pclass and Fare
+ 2. |r|=0.4921 between Pclass and Age
+ 3. |r|=0.3379 between Age and Fare
+ 4. |r|=0.3069 between SibSp and Parch
+ 5. |r|=0.2300 between Parch and Fare
+ 6. |r|=0.1715 between SibSp and Fare
+ 7. |r|=0.0916 between Age and SibSp
+ 8. |r|=0.0612 between Age and Parch
+ 9. |r|=0.0431 between PassengerId and Parch
+10. |r|=0.0341 between PassengerId and Age
+11. |r|=0.0268 between PassengerId and Pclass
+12. |r|=0.0187 between Pclass and Parch
+13. |r|=0.0082 between PassengerId and Fare
+14. |r|=0.0038 between PassengerId and SibSp
+15. |r|=0.0011 between Pclass and SibSp
+
