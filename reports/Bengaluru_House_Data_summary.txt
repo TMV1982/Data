@@ -1,0 +1,39 @@
+File: Bengaluru_House_Data.csv
+Size: 938020 bytes
+Rows (excluding header): 13320
+Columns: 9
+
+Column overview:
+- area_type: categorical | missing: 0 (0.00%) | non-missing: 13320
+- availability: categorical | missing: 0 (0.00%) | non-missing: 13320
+- location: categorical | missing: 1 (0.01%) | non-missing: 13319
+- size: categorical | missing: 16 (0.12%) | non-missing: 13304
+- society: categorical | missing: 5502 (41.31%) | non-missing: 7818
+- total_sqft: numeric | missing: 0 (0.00%) | non-missing: 13320
+- bath: numeric | missing: 73 (0.55%) | non-missing: 13247
+- balcony: numeric | missing: 609 (4.57%) | non-missing: 12711
+- price: numeric | missing: 0 (0.00%) | non-missing: 13320
+
+Numeric columns summary:
+- total_sqft: count=13274 min=1 Q1=1100 median=1276 Q3=1680 max=5.227e+04 mean=1560 std=1238
+- bath: count=13247 min=1 Q1=2 median=2 Q3=3 max=40 mean=2.693 std=1.341
+- balcony: count=12711 min=0 Q1=1 median=2 Q3=2 max=3 mean=1.584 std=0.8173
+- price: count=13320 min=8 Q1=50 median=72 Q3=120 max=3600 mean=112.6 std=149
+
+Categorical columns summary (top 10):
+- area_type: unique=4 | top: Super built-up  Area(8790), Built-up  Area(2418), Plot  Area(2025), Carpet  Area(87)
+- availability: unique=81 | top: Ready To Move(10581), 18-Dec(307), 18-May(295), 18-Apr(271), 18-Aug(200), 19-Dec(185), 18-Jul(143), 18-Mar(131), 18-Jun(99), 20-Dec(98)
+- location: unique=1294 | top: Whitefield(541), Sarjapur  Road(399), Electronic City(304), Kanakpura Road(273), Thanisandra(237), Yelahanka(213), Uttarahalli(186), Hebbal(177), Marathahalli(175), Raja Rajeshwari Nagar(171)
+- size: unique=31 | top: 2 BHK(5199), 3 BHK(4310), 4 Bedroom(826), 4 BHK(591), 3 Bedroom(547), 1 BHK(538), 2 Bedroom(329), 5 Bedroom(297), 6 Bedroom(191), 1 Bedroom(105)
+- society: unique=2688 | top: GrrvaGr(80), PrarePa(76), Sryalan(59), Prtates(59), GMown E(56), Bhmesy(51), Prtanha(51), Prityel(50), Prarkun(49), PrityTr(49)
+
+Top numeric correlations (absolute, up to 15):
+ 1. |r|=0.5756 between total_sqft and price
+ 2. |r|=0.4563 between bath and price
+ 3. |r|=0.3927 between total_sqft and bath
+ 4. |r|=0.2042 between bath and balcony
+ 5. |r|=0.1487 between total_sqft and balcony
+ 6. |r|=0.1204 between balcony and price
+
+Price summary: count=13320 min=8 median=72 max=3600
+

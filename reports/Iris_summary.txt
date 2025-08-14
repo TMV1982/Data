@@ -1,0 +1,40 @@
+File: Iris.csv
+Size: 5107 bytes
+Rows (excluding header): 150
+Columns: 6
+
+Column overview:
+- Id: numeric | missing: 0 (0.00%) | non-missing: 150
+- SepalLengthCm: numeric | missing: 0 (0.00%) | non-missing: 150
+- SepalWidthCm: numeric | missing: 0 (0.00%) | non-missing: 150
+- PetalLengthCm: numeric | missing: 0 (0.00%) | non-missing: 150
+- PetalWidthCm: numeric | missing: 0 (0.00%) | non-missing: 150
+- Species: categorical | missing: 0 (0.00%) | non-missing: 150
+
+Numeric columns summary:
+- Id: count=150 min=1 Q1=38.25 median=75.5 Q3=112.8 max=150 mean=75.5 std=43.45
+- SepalLengthCm: count=150 min=4.3 Q1=5.1 median=5.8 Q3=6.4 max=7.9 mean=5.843 std=0.8281
+- SepalWidthCm: count=150 min=2 Q1=2.8 median=3 Q3=3.3 max=4.4 mean=3.054 std=0.4336
+- PetalLengthCm: count=150 min=1 Q1=1.6 median=4.35 Q3=5.1 max=6.9 mean=3.759 std=1.764
+- PetalWidthCm: count=150 min=0.1 Q1=0.3 median=1.3 Q3=1.8 max=2.5 mean=1.199 std=0.7632
+
+Categorical columns summary (top 10):
+- Species: unique=3 | top: Iris-setosa(50), Iris-versicolor(50), Iris-virginica(50)
+
+Top numeric correlations (absolute, up to 15):
+ 1. |r|=0.9628 between PetalLengthCm and PetalWidthCm
+ 2. |r|=0.8998 between Id and PetalWidthCm
+ 3. |r|=0.8827 between Id and PetalLengthCm
+ 4. |r|=0.8718 between SepalLengthCm and PetalLengthCm
+ 5. |r|=0.8180 between SepalLengthCm and PetalWidthCm
+ 6. |r|=0.7167 between Id and SepalLengthCm
+ 7. |r|=0.4205 between SepalWidthCm and PetalLengthCm
+ 8. |r|=0.3977 between Id and SepalWidthCm
+ 9. |r|=0.3565 between SepalWidthCm and PetalWidthCm
+10. |r|=0.1094 between SepalLengthCm and SepalWidthCm
+
+Species distribution:
+- Iris-setosa: 50
+- Iris-versicolor: 50
+- Iris-virginica: 50
+
